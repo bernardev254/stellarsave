@@ -1,0 +1,26 @@
+# Rust / Soroban
+/target/
+**/target/
+*.wasm
+*.dSYM
+
+# Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+pk.keep
+pk.txt
+.privkey
+.priv_key
+
+# Logs
+*.log
+.DS_Store

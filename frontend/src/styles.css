@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-stellar-bg: #f7f8fb;
+  --color-stellar-ink: #101828;
+  --color-stellar-muted: #64748b;
+  --color-stellar-line: #d8e0ea;
+  --color-stellar-blue: #3157ff;
+  --color-stellar-blue-dark: #223ed6;
+  --color-stellar-cyan: #00a6d6;
+  --color-stellar-success: #168a4a;
+  --color-stellar-warning: #a15c00;
+  --color-stellar-danger: #c73535;
+}
+
+html { color-scheme: light; }
+body { @apply m-0 min-h-screen bg-stellar-bg font-sans text-stellar-ink antialiased; }
+button, input { font: inherit; }
+button { @apply cursor-pointer border-0; }
+button:disabled { @apply cursor-not-allowed opacity-60; }
+.field { @apply min-h-12 w-full rounded-lg border border-stellar-line bg-white px-3 text-stellar-ink outline-stellar-blue/20; }
