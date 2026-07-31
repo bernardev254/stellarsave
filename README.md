@@ -27,6 +27,8 @@ stellarsave/
   scripts/            # Build/deploy helpers
 ```
 
+For a detailed architecture diagram and token transfer flow, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Smart Contract
 
 The Soroban contract lives in `contracts/savings`.
